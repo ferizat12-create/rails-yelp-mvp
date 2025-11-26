@@ -1,0 +1,8 @@
+<h1>Here you can edit the Restaurant(restaurant.name)</h1>
+
+<%= simple_form_for(@restaurant) do |f| %>
+  <%= f.input :name %>
+  <%= f.input :address %>
+  <%= f.input :category %>
+  <%= f.submit %>
+<% end %>
